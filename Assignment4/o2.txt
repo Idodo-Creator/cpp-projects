@@ -1,0 +1,252 @@
+You enter room 0
+Player (100/100) - 20
+1. Look around
+2. Rest at the campfire
+3. Train
+4. Fight the monster
+5. Scout ahead
+6. Move on
+There is a campfire that heals 15 health
+There is a training spot that costs 2 health per damage point
+Player (100/100) - 20
+1. Look around
+2. Rest at the campfire
+3. Train
+4. Fight the monster
+5. Scout ahead
+6. Move on
+You sit by the campfire and heal 15 health
+Player (100/100) - 20
+1. Look around
+2. Rest at the campfire
+3. Train
+4. Fight the monster
+5. Scout ahead
+6. Move on
+The campfire has burned out
+Player (100/100) - 20
+1. Look around
+2. Rest at the campfire
+3. Train
+4. Fight the monster
+5. Scout ahead
+6. Move on
+The campfire has burned out
+There is a training spot that costs 2 health per damage point
+Player (100/100) - 20
+1. Look around
+2. Rest at the campfire
+3. Train
+4. Fight the monster
+5. Scout ahead
+6. Move on
+How many damage points do you want to train? Each point costs 2 health
+You decide not to train
+Player (100/100) - 20
+1. Look around
+2. Rest at the campfire
+3. Train
+4. Fight the monster
+5. Scout ahead
+6. Move on
+How many damage points do you want to train? Each point costs 2 health
+You are too weak to train that much
+Player (100/100) - 20
+1. Look around
+2. Rest at the campfire
+3. Train
+4. Fight the monster
+5. Scout ahead
+6. Move on
+How many damage points do you want to train? Each point costs 2 health
+You train hard and gain 5 damage at the cost of 10 health
+Player (90/100) - 25
+1. Look around
+2. Rest at the campfire
+3. Train
+4. Fight the monster
+5. Scout ahead
+6. Move on
+There is no monster here
+Player (90/100) - 25
+1. Look around
+2. Rest at the campfire
+3. Train
+4. Fight the monster
+5. Scout ahead
+6. Move on
+You peek into the next room
+You see a smaller monster
+Monster (10/10) - 5
+Player (90/100) - 25
+1. Look around
+2. Rest at the campfire
+3. Train
+4. Fight the monster
+5. Scout ahead
+6. Move on
+You enter room 1
+Player (90/100) - 25
+1. Look around
+2. Rest at the campfire
+3. Train
+4. Fight the monster
+5. Scout ahead
+6. Move on
+You see a smaller monster
+Monster (10/10) - 5
+Player (90/100) - 25
+1. Look around
+2. Rest at the campfire
+3. Train
+4. Fight the monster
+5. Scout ahead
+6. Move on
+There is no campfire here
+Player (90/100) - 25
+1. Look around
+2. Rest at the campfire
+3. Train
+4. Fight the monster
+5. Scout ahead
+6. Move on
+There is no training spot here
+Player (90/100) - 25
+1. Look around
+2. Rest at the campfire
+3. Train
+4. Fight the monster
+5. Scout ahead
+6. Move on
+The monster blocks your way
+Player (90/100) - 25
+1. Look around
+2. Rest at the campfire
+3. Train
+4. Fight the monster
+5. Scout ahead
+6. Move on
+You encounter a smaller monster
+Monster (10/10) - 5
+You deal 25 damage to the monster and leave it with 0 health
+You defeat the monster and go on with your journey
+Player (90/100) - 25
+1. Look around
+2. Rest at the campfire
+3. Train
+4. Fight the monster
+5. Scout ahead
+6. Move on
+The room is empty
+Player (90/100) - 25
+1. Look around
+2. Rest at the campfire
+3. Train
+4. Fight the monster
+5. Scout ahead
+6. Move on
+You peek into the next room
+The room is empty
+Player (90/100) - 25
+1. Look around
+2. Rest at the campfire
+3. Train
+4. Fight the monster
+5. Scout ahead
+6. Move on
+You enter room 2
+Player (90/100) - 25
+1. Look around
+2. Rest at the campfire
+3. Train
+4. Fight the monster
+5. Scout ahead
+6. Move on
+The room is empty
+Player (90/100) - 25
+1. Look around
+2. Rest at the campfire
+3. Train
+4. Fight the monster
+5. Scout ahead
+6. Move on
+You peek into the next room
+There is a campfire that heals 10 health
+You see a similarly sized monster
+Monster (90/90) - 25
+Player (90/100) - 25
+1. Look around
+2. Rest at the campfire
+3. Train
+4. Fight the monster
+5. Scout ahead
+6. Move on
+You enter room 3
+Player (90/100) - 25
+1. Look around
+2. Rest at the campfire
+3. Train
+4. Fight the monster
+5. Scout ahead
+6. Move on
+There is a campfire that heals 10 health
+You see a similarly sized monster
+Monster (90/90) - 25
+Player (90/100) - 25
+1. Look around
+2. Rest at the campfire
+3. Train
+4. Fight the monster
+5. Scout ahead
+6. Move on
+You encounter a similarly sized monster
+Monster (90/90) - 25
+You deal 25 damage to the monster and leave it with 65 health
+The monster deals 25 damage to you and leaves you with 65 health
+You deal 25 damage to the monster and leave it with 40 health
+The monster deals 25 damage to you and leaves you with 40 health
+You deal 25 damage to the monster and leave it with 15 health
+The monster deals 25 damage to you and leaves you with 15 health
+You deal 25 damage to the monster and leave it with 0 health
+You defeat the monster and go on with your journey
+Player (15/100) - 25
+1. Look around
+2. Rest at the campfire
+3. Train
+4. Fight the monster
+5. Scout ahead
+6. Move on
+You peek into the next room
+There is a training spot that costs 1 health per damage point
+You see a larger monster
+Monster (50/50) - 20
+Player (15/100) - 25
+1. Look around
+2. Rest at the campfire
+3. Train
+4. Fight the monster
+5. Scout ahead
+6. Move on
+You enter room 4
+Player (15/100) - 25
+1. Look around
+2. Rest at the campfire
+3. Train
+4. Fight the monster
+5. Scout ahead
+6. Move on
+There is a training spot that costs 1 health per damage point
+You see a larger monster
+Monster (50/50) - 20
+Player (15/100) - 25
+1. Look around
+2. Rest at the campfire
+3. Train
+4. Fight the monster
+5. Scout ahead
+6. Move on
+You encounter a larger monster
+Monster (50/50) - 20
+You deal 25 damage to the monster and leave it with 25 health
+The monster deals 20 damage to you and leaves you with 0 health
+You lost to the dungeon
